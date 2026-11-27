@@ -98,6 +98,16 @@
             app:layout_columnSpan="2"
             app:layout_gravity="center_horizontal" />
 
+        <Button
+            android:id="@+id/btnToNote"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:backgroundTint="#212121"
+            android:text="Note"
+            app:layout_columnSpan="2"
+            app:layout_gravity="center_horizontal" />
+
     </androidx.gridlayout.widget.GridLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

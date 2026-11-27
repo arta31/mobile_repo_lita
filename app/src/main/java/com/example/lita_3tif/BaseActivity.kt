@@ -10,6 +10,7 @@ import androidx.fragment.app.Fragment
 import com.example.lita_3tif.Home.HomeFragment
 import com.example.lita_3tif.Message.MessageFragment
 import com.example.lita_3tif.More.MoreFragment
+import com.example.lita_3tif.Note.NoteFragment
 import com.example.lita_3tif.databinding.ActivityBaseBinding
 
 class BaseActivity : AppCompatActivity() {
@@ -39,6 +40,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.more -> {
                     replaceFragment(MoreFragment())
+                    true
+                }
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
                     true
                 }
                 else -> false // return false jika item tidak ada yang di klik
